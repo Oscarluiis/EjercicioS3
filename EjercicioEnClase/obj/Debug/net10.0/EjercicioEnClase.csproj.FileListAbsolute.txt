@@ -1,0 +1,14 @@
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/bin/Debug/net10.0/EjercicioEnClase
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/bin/Debug/net10.0/EjercicioEnClase.deps.json
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/bin/Debug/net10.0/EjercicioEnClase.runtimeconfig.json
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/bin/Debug/net10.0/EjercicioEnClase.dll
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/bin/Debug/net10.0/EjercicioEnClase.pdb
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.AssemblyInfoInputs.cache
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.AssemblyInfo.cs
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.csproj.CoreCompileInputs.cache
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.dll
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/refint/EjercicioEnClase.dll
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.pdb
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/EjercicioEnClase.genruntimeconfig.cache
+/Users/oscarluiis/RiderProjects/EjercicioEnClase/EjercicioEnClase/obj/Debug/net10.0/ref/EjercicioEnClase.dll
